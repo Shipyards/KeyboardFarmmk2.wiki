@@ -15,12 +15,21 @@ private std::streampos readpos | stores the abstract position of the read pointe
 
 
 member functions:
+
 constructor(std::string filenamein) | will add ".bin" to the end of the string if the 4th from last character isn't '.'
+
 deconstuctor()
+
 [stream pointer manager functions]
+
 void ptr_tostart() | moves the Fstream pointer to the start of the file, saves last position
+
 void ptr_toend() | moves the Fstream pointer to the end of the file, saves last position
+
 void ptr_toread() | moves the Fstream pointer to the read position, saves last position
-void ptr_towrite() | mvoes the Fstream pointer to the write position, savles last position
+
+void ptr_towrite() | mvoes the Fstream pointer to the write position, saves last position
+
 [Read/write functions & their overloads]
+
 void write<class T>(T writethis) | writes reinterpret_cast<char*>(writethis) to file
